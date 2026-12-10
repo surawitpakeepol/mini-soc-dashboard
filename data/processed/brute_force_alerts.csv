@@ -1,0 +1,7 @@
+source_user,source_computer,failed_attempts,first_seen,last_seen,severity,alert_type
+C2480$@DOM1,C2479,5,49,205,High,Possible Brute Force
+C2653$@DOM1,C2653,5,52,62,High,Possible Brute Force
+C2753$@DOM1,C2752,5,76,242,High,Possible Brute Force
+C3131$@DOM1,C3131,5,471,499,High,Possible Brute Force
+U199@DOM1,C1929,5,38,336,High,Possible Brute Force
+U7353@C1596,C1596,5,11,63,High,Possible Brute Force
